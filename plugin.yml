@@ -1,0 +1,21 @@
+name: KingdomGuardAC
+version: 1.0.0
+main: com.kingdomguard.ac.KingdomGuardAC
+api-version: '1.21'
+author: KingdomGuard
+description: Lightweight heuristic anti-cheat with 72-hour automatic bans.
+permissions:
+  kingdomguardac.notify:
+    description: Receive anti-cheat alerts
+    default: op
+  kingdomguardac.bypass:
+    description: Bypass anti-cheat checks
+    default: op
+  kingdomguardac.reload:
+    description: Reload anti-cheat configuration
+    default: op
+commands:
+  kgac:
+    description: KingdomGuardAC admin commands
+    usage: /kgac reload
+    permission: kingdomguardac.reload

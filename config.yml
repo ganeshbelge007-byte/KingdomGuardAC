@@ -1,0 +1,24 @@
+# Thresholds are deliberately conservative to reduce false positives.
+# Tune these for your server, movement plugins, and game mode.
+ban-duration-hours: 72
+checks:
+  speed:
+    enabled: true
+    max-horizontal-distance-per-tick: 0.82
+    violations-to-ban: 5
+  flight:
+    enabled: true
+    max-airborne-ticks: 45
+    max-upward-motion: 0.42
+    violations-to-ban: 5
+  reach:
+    enabled: true
+    max-distance: 4.25
+    violations-to-ban: 3
+  combat-rate:
+    enabled: true
+    max-hits-per-second: 18
+    multi-target-hits-to-flag: 5
+    violations-to-ban: 3
+alerts:
+  enabled: true
